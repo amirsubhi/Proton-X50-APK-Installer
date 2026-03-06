@@ -26,7 +26,7 @@ A script in USB drive to install your own APK in Proton X50 Infotainment System.
 
 ![image](https://user-images.githubusercontent.com/17538895/173135211-cc8a3703-e19a-4657-83b7-f87715a247d1.png)
 
-7. Enable "Unknown Sources" and redo step 7. Now you should be able to install the app. 
+7. Enable "Unknown Sources" and redo step 6. Now you should be able to install the app.
 
 ![image](https://user-images.githubusercontent.com/17538895/173135304-6040f394-4da5-4122-9687-25c39364c63e.png)
 
@@ -73,7 +73,7 @@ We tested following working apps:
 ##
 **Q: After install apps, headunit runs slow. What can I do?**
 
-**A: Not only are the system outdated, the hardware specifications of Infotainment System aren't very updated too. Keep only the app you need. There might be some optimization that can be made, please it to suggest me by [submitting an issue in Github](https://github.com/xeon1989/Proton-X50-APK-Installer/issues).**
+**A: Not only is the system outdated, the hardware specifications of the Infotainment System aren't very updated too. Keep only the apps you need. There might be some optimizations that can be made, please suggest them by [submitting an issue in Github](https://github.com/xeon1989/Proton-X50-APK-Installer/issues).**
 ##
 **Q: I have an issue with my head unit!**
 

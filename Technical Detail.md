@@ -10,11 +10,12 @@ Therefore, this bash script has been placed to trigger another bash script "done
 ![image](https://user-images.githubusercontent.com/17538895/172923228-8c41490f-fde7-44e5-b073-a555e740fdfc.png)
 
 In done.sh, it basically does things below:
-- mount /data partition
-- create new folder to place your APK file
-- copy your APK file from USB root directory and paste in /data/app
-- set correct permission
-- delete "point of entry" to avoid loop
-- sync file system changes and reboot after 10 seconds
+- redirect all output to a timestamped log file on the USB drive for debugging
+- set PATH to include standard Android binary locations
+- open the Wireless Charging settings screen as a visual indicator that the script has started
+- install ES.apk from the USB drive root using `pm install` (with flags: replace existing, allow test/downgrade, grant all permissions, for user 0)
+- rename the entry script folder (appends "_done") to prevent the infotainment system from re-triggering it on next USB insertion
+- open the Android Settings app as a visual indicator that the script has completed
+- sync filesystem changes
 
 ![image](https://user-images.githubusercontent.com/17538895/172923573-18867149-4902-4a9a-ba6f-9d7f69d5b566.png)
